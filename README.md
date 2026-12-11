@@ -72,6 +72,3 @@
 ![](http://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=matsuda-tkm&theme=nord_dark)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/stats?username=matsuda-tkm&theme=nord_dark)
 ![](http://github-profile-summary-cards.vercel.app/api/cards/productive-time?username=matsuda-tkm&theme=nord_dark&utcOffset=9)
-
-## Trophy
-![trophy](https://github-profile-trophy.vercel.app/?username=matsuda-tkm&theme=nord_dark)
