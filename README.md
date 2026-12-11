@@ -24,7 +24,7 @@
     - 🌤️ Climate Physics Laboratory
     - 🌧️ Front Detection Using Deep Learning
 - 🧑‍💻 Career
-    - 🏢 [Athena Technologies](https://athenatech.jp/) (2023/12-) : VPoE / Project Manager
+    - 🏢 [Athena Technologies](https://athenatech.jp/) (2023/12-) : VPoE / PdM / Project Manager
     - 🏢 [AVILEN](https://avilen.co.jp/) (2022/5-) : DS-Hub
     - 🏢 [LangCore](https://corp.langcore.org/) (2025/10-2026/1) : Project Manager
 - 👥 Community
@@ -41,15 +41,27 @@
 - 🏆 Awards
     - JpGU 2025: Outstanding Student Presentation Award [🔗](https://www.jpgu.org/publications/mailnews/20250711/)
     - MSJ 2026 Autumn Meeting: Matsuno Award [🔗](https://www.metsoc.jp/2026/11/30/45212)
+- 🧭 Management
+    - Product management (in-house LLM platform and AI guardrail products, 2026/9-)
+      - Roadmap planning, requirements definition, issue prioritization
+      - Extracting customer needs from sales meeting records
+    - Engineering management (VPoE)
+      - Hiring: candidate evaluation, intern interviews
+      - Member development: onboarding training, code and analysis reviews, performance evaluation
+      - Built an in-house tool for member assignment, time tracking and project profit management
+    - Project management
+      - AI development projects for manufacturing, finance and healthcare clients
+      - Weekly meetings, client communication, task assignment
+    - Community leadership: KaiRA 4th Leader (2023.4-2025.3)
 - 💪 Skills
-    - Python (5 years)
+    - Python
       - Numpy, Pandas, Scikit-learn, PyTorch, Flask, Streamlit, etc...
-    - AWS, Terraform (2 year)
+    - AWS, Azure, Terraform
       - Lambda, EC2, ECS on Fargate, SageMaker, S3, CloudWatch etc...
-    - Git, Docker (3 year)
+    - Git, Docker
     - HTML, CSS, Javascript, TypeScript (a little experience)
 
-[![My Skills](https://skillicons.dev/icons?i=py,pytorch,vscode,html,css,js,docker,git,github,latex,notion,apple,linux,windows,aws,terraform&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,pytorch,vscode,html,css,js,docker,git,github,latex,notion,apple,linux,windows,aws,azure,terraform&perline=8)](https://skillicons.dev)
 
 ## Stats
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=matsuda-tkm&theme=nord_dark)
