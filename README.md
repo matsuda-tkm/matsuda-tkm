@@ -40,6 +40,7 @@
     - [Open Hack U 2025 OSAKA](https://hacku.yahoo.co.jp/hacku2025_osaka/) <a href="https://github.com/matsuda-tkm/DebugMaster"><img src="https://img.shields.io/badge/DebugMaster-Github-181717.svg?logo=github&style=plastic"></a>
 - 🏆 Awards
     - JpGU 2025: Outstanding Student Presentation Award [🔗](https://www.jpgu.org/publications/mailnews/20250711/)
+    - MSJ 2026 Autumn Meeting: Matsuno Award [🔗](https://www.metsoc.jp/2026/11/30/45212)
 - 💪 Skills
     - Python (5 years)
       - Numpy, Pandas, Scikit-learn, PyTorch, Flask, Streamlit, etc...
