@@ -58,10 +58,10 @@
       - Numpy, Pandas, Scikit-learn, PyTorch, Flask, Streamlit, etc...
     - AWS, Azure, Terraform
       - Lambda, EC2, ECS on Fargate, SageMaker, S3, CloudWatch etc...
-    - Git, Docker
+    - Git, Docker, Kubernetes
     - HTML, CSS, Javascript, TypeScript (a little experience)
 
-[![My Skills](https://skillicons.dev/icons?i=py,pytorch,vscode,html,css,js,docker,git,github,latex,notion,apple,linux,windows,aws,azure,terraform&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,pytorch,vscode,html,css,js,docker,kubernetes,git,github,latex,notion,apple,linux,windows,aws,azure,terraform&perline=8)](https://skillicons.dev)
 
 ## Stats
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=matsuda-tkm&theme=nord_dark)
