@@ -54,14 +54,17 @@
       - Weekly meetings, client communication, task assignment
     - Community leadership: KaiRA 4th Leader (2023.4-2025.3)
 - 💪 Skills
-    - Python
-      - Numpy, Pandas, Scikit-learn, PyTorch, Flask, Streamlit, etc...
-    - AWS, Azure, Terraform
-      - Lambda, EC2, ECS on Fargate, SageMaker, S3, CloudWatch etc...
-    - Git, Docker, Kubernetes
-    - HTML, CSS, Javascript, TypeScript (a little experience)
+    - Machine Learning: PyTorch, PyTorch Lightning, segmentation-models-pytorch, YOLO
+      - Deep learning models for weather front detection and satellite precipitation estimation (research, 2 awards)
+      - Image detection models delivered to manufacturing clients
+    - LLM Infrastructure: Kubernetes (AKS, k3s), on-premise LLM serving, ONNX
+      - Deployed an on-premise LLM platform for financial institutions
+    - Web Development: TypeScript, React, Next.js, Prisma, FastAPI, Vercel
+      - Built and operate an in-house resource management tool (with MCP server)
+    - Data: xarray, NetCDF/HDF5, Pandas, Cartopy
+    - Cloud / DevOps: AWS, Azure, Google Cloud, Terraform, Docker, Git, uv
 
-[![My Skills](https://skillicons.dev/icons?i=py,pytorch,vscode,html,css,js,docker,kubernetes,git,github,latex,notion,apple,linux,windows,aws,azure,terraform&perline=8)](https://skillicons.dev)
+[![My Skills](https://skillicons.dev/icons?i=py,pytorch,ts,react,nextjs,prisma,fastapi,vscode,html,css,js,docker,kubernetes,git,github,latex,notion,apple,linux,windows,aws,azure,gcp,terraform&perline=8)](https://skillicons.dev)
 
 ## Stats
 ![](http://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=matsuda-tkm&theme=nord_dark)
